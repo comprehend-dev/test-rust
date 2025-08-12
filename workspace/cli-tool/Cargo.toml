@@ -1,0 +1,16 @@
+[package]
+name = "cli-tool"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "cli-tool"
+path = "src/main.rs"
+
+[dependencies]
+clap = { version = "4.0", features = ["derive"] }
+tokio = { workspace = true }
+anyhow = { workspace = true }
+serde = { workspace = true }
+shared-models = { path = "../shared-models" }
+utils = { path = "../utils" }
